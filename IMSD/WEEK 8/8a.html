@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>Largest number</title>
+</head>
+<body>
+<script>
+   var a = parseInt(prompt("Enter first number"));
+   var b = parseInt(prompt("Enter second number"));
+   var c = parseInt(prompt("Enter third number"));
+
+   var result;
+
+   if (a == b && b == c) {
+       result = "Equal Numbers";
+   }
+   else if (a > b && a > c) {
+       result = "a is largest number",+a;
+   }
+   else if (b > a && b > c) {
+       result = "b is largest number",+b;
+   }
+   else {
+       result = "c is largest number",+c;
+   }
+
+   document.write(result);
+</script>
+</body>
+</html>

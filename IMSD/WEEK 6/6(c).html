@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Input Methods in JavaScript</title>
+    <script>
+        // 1. Input using prompt()
+        function takePromptInput() {
+            let name = prompt("Enter your name:");
+            document.getElementById("output1").innerHTML = "Hello, " + name;
+        }
+
+        // 2. Input using text field (onclick button)
+        function takeTextInput() {
+            let val = document.getElementById("txtInput").value;
+            document.getElementById("output2").innerHTML = "You entered: " + val;
+        }
+
+        // 3. Input using event listener
+        function setupEvent() {
+            document.getElementById("btnEvent").addEventListener("click", function() {
+                let age = document.getElementById("ageInput").value;
+                document.getElementById("output3").innerHTML = "Your age is: " + age;
+            });
+        }
+    </script>
+</head>
+<body onload="setupEvent()">
+
+    <h2>1. Input using prompt()</h2>
+    <button onclick="takePromptInput()">Enter Name</button>
+    <p id="output1"></p>
+
+    <h2>2. Input using Textbox & Button</h2>
+    <input type="text" id="txtInput" placeholder="Enter something">
+    <button onclick="takeTextInput()">Submit</button>
+    <p id="output2"></p>
+
+    <h2>3. Input using Event Listener</h2>
+    <input type="number" id="ageInput" placeholder="Enter your age">
+    <button id="btnEvent">Submit Age</button>
+    <p id="output3"></p>
+
+</body>
+</html>

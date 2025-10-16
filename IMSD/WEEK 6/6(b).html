@@ -1,0 +1,28 @@
+<html>
+<head>
+  <title>JS Output Methods</title>
+</head>
+<body>
+  <h2>JavaScript Output Methods</h2>
+
+
+  <p id="demo"></p>
+
+  <div id="outputArea"></div>
+
+  <button onclick="showOutputs()">Show Outputs</button>
+
+  <script>
+    function showOutputs() {
+
+      alert("This is an alert box!");
+      console.log("This is a message in the console.");
+
+      document.getElementById("outputArea").innerHTML = "This simulates document.write output.<br>";
+
+
+      document.getElementById("demo").innerHTML = "This is output using innerHTML.";
+    }
+  </script>
+</body>
+</html>
